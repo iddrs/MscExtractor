@@ -1,0 +1,35 @@
+﻿<Window x:Name="wndMain" x:Class="MscExtractor.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MscExtractor"
+        mc:Ignorable="d"
+        Title="MSC Extractor" Height="450" Width="800" ResizeMode="CanMinimize" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <TabControl>
+            <TabItem Header="Conversão">
+                <Grid Background="#FFE5E5E5">
+                    <Label Content="Arquivo *.CSV da MSC" HorizontalAlignment="Left" Margin="10,21,0,0" VerticalAlignment="Top"/>
+                    <TextBox x:Name="entryMscFilePath" HorizontalAlignment="Left" Margin="143,25,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="612"/>
+                    <Button x:Name="btnStartConversion" Content="Converter" HorizontalAlignment="Left" Margin="679,329,0,0" VerticalAlignment="Top" Height="34" Width="76" Click="BtnStartConversion_Click" IsEnabled="False"/>
+                    <Button x:Name="btnSelectMscFile" Content="Selecionar" HorizontalAlignment="Left" Margin="679,48,0,0" VerticalAlignment="Top" Height="34" Width="76" Click="BtnSelectMscFile_Click"/>
+                </Grid>
+            </TabItem>
+            <TabItem Header="Configurações">
+                <Grid Background="#FFE5E5E5">
+                    <Label Content="DB Host" HorizontalAlignment="Left" Margin="24,22,0,0" VerticalAlignment="Top"/>
+                    <TextBox x:Name="entryDbHostConfig" HorizontalAlignment="Left" Margin="123,26,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="356"/>
+                    <Label Content="DB User" HorizontalAlignment="Left" Margin="24,60,0,0" VerticalAlignment="Top"/>
+                    <TextBox x:Name="entryDbUserConfig" HorizontalAlignment="Left" Margin="123,64,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="356"/>
+                    <Label Content="DB Password" HorizontalAlignment="Left" Margin="24,97,0,0" VerticalAlignment="Top"/>
+                    <PasswordBox x:Name="entryDbPasswordConfig" HorizontalAlignment="Left" Margin="123,101,0,0" VerticalAlignment="Top" Width="356"/>
+                    <Label Content="DB Name" HorizontalAlignment="Left" Margin="24,135,0,0" VerticalAlignment="Top"/>
+                    <TextBox x:Name="entryDbNameConfig" HorizontalAlignment="Left" Margin="123,139,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="356"/>
+                    <Button x:Name="btnSaveConfig" Content="Salvar" HorizontalAlignment="Left" Margin="653,336,0,0" VerticalAlignment="Top" Height="33" Width="74" Click="BtnSaveConfig_Click"/>
+                </Grid>
+            </TabItem>
+        </TabControl>
+
+    </Grid>
+</Window>
